@@ -1,46 +1,114 @@
 # 32 Skills
 
-Coleção de **32 skills** de Conteúdo & Copywriting para agentes de IA (Hermes Agent / Claude Skills).
+Coleção de **32 skills** de **Conteúdo & Copywriting** para agentes de IA (LLMs), organizadas para produção de copy persuasiva, roteiros e materiais de marketing digital de alta conversão.
 
-## Skills
+---
 
-1. ad-copy-variants
-2. bio-writer
-3. blog-seo-writer
-4. brand-voice-guide
-5. carousel-creator
-6. case-study-writer
-7. comparison-content
-8. content-calendar
-9. cta-optimizer
-10. email-subject-lines
-11. faq-generator
-12. headline-formulas
-13. hooks-swipe-file
-14. instagram-caption
-15. linkedin-post
-16. micro-copy
-17. newsletter-writer
-18. podcast-outline
-19. press-release
-20. product-description
-21. review-response
-22. rewrite-improver
-23. sales-page-copy
-24. script-cold-outreach
-25. seo-meta-writer
-26. storytelling-framework
-27. tagline-generator
-28. thread-twitter-x
-29. ugc-brief
-30. video-script
-31. webinar-script
-32. whatsapp-scripts
+## Lista de Skills
 
-## Estrutura
+| Nome | Descrição |
+|------|-----------|
+| ad-copy-variants | Gera múltiplas variações de copy de anúncios otimizadas para diferentes plataformas e objetivos de marketing, com foco em persuasão e performance. |
+| bio-writer | Cria biografias persuasivas e otimizadas para diversos contextos, como LinkedIn, Instagram, websites pessoais e materiais de marketing. |
+| blog-seo-writer | Planeja, escreve e otimiza artigos de blog com foco em SEO, gerando tráfego orgânico e conversões para públicos específicos. |
+| brand-voice-guide | Cria e refina guias de voz de marca completos, garantindo consistência e impacto em todas as comunicações. |
+| carousel-creator | Cria carrosséis persuasivos e de alto impacto para redes sociais, combinando storytelling visual e copy estratégica. |
+| case-study-writer | Estrutura e redige estudos de caso persuasivos, transformando histórias de sucesso de clientes em ativos de marketing convincentes. |
+| comparison-content | Cria conteúdo de comparação detalhado e persuasivo, destacando produtos, serviços ou soluções concorrentes para auxiliar na decisão de compra. |
+| content-calendar | Planeja, organiza e executa estratégias de conteúdo digital através da criação de calendários editoriais otimizados. |
+| cta-optimizer | Analisa, cria e otimiza Calls to Action (CTAs) para maximizar taxas de conversão e engajamento em diversos contextos. |
+| email-subject-lines | Cria linhas de assunto de e-mail altamente persuasivas e otimizadas para maximizar taxas de abertura e engajamento. |
+| faq-generator | Gera FAQs abrangentes, persuasivas e otimizadas para SEO, respondendo às principais dúvidas de usuários e clientes. |
+| headline-formulas | Gera manchetes e títulos altamente persuasivos e otimizados, utilizando fórmulas e frameworks comprovados. |
+| hooks-swipe-file | Gera ganchos (hooks) de alta conversão para diversos formatos de conteúdo, usando frameworks comprovados e exemplos práticos. |
+| instagram-caption | Cria legendas de Instagram engajadoras, otimizadas para conversão e alinhadas aos objetivos de marketing. |
+| linkedin-post | Cria posts para LinkedIn otimizados para engajamento, autoridade e conversão, com técnicas avançadas de copywriting. |
+| micro-copy | Cria textos concisos, eficazes e persuasivos para interfaces de usuário, focando em usabilidade e conversão. |
+| newsletter-writer | Redige newsletters envolventes e persuasivas, com foco em copy que converte, nutre leads e fortalece o relacionamento com a audiência. |
+| podcast-outline | Cria roteiros e outlines de podcast estruturados e envolventes, focados na retenção do ouvinte e na entrega de valor. |
+| press-release | Redige press releases impactantes e prontos para distribuição, seguindo as melhores práticas de jornalismo e relações públicas. |
+| product-description | Cria descrições de produtos persuasivas e otimizadas para conversão, aplicando técnicas avançadas de copywriting e SEO. |
+| review-response | Cria respostas estratégicas e persuasivas para avaliações de clientes, transformando feedback em oportunidades de engajamento. |
+| rewrite-improver | Otimiza, aprimora e reescreve conteúdos existentes para maximizar clareza, persuasão, engajamento e performance. |
+| sales-page-copy | Cria páginas de vendas persuasivas e de alta conversão, do headline ao CTA, usando estruturas comprovadas e gatilhos mentais. |
+| script-cold-outreach | Cria scripts de cold outreach persuasivos e eficazes para e-mail, LinkedIn e outras plataformas, com foco em personalização. |
+| seo-meta-writer | Cria meta títulos e meta descrições otimizados para SEO, aumentando a visibilidade e o CTR nos resultados de busca. |
+| storytelling-framework | Estrutura narrativas persuasivas e envolventes usando frameworks consagrados para diversos contextos de comunicação e marketing. |
+| tagline-generator | Gera taglines persuasivas, memoráveis e estrategicamente alinhadas para produtos, serviços e marcas. |
+| thread-twitter-x | Cria threads no X (Twitter) persuasivas e engajadoras, focadas em estratégias de copywriting e crescimento. |
+| ugc-brief | Cria briefs de User-Generated Content (UGC) completos e acionáveis para criadores produzirem conteúdo autêntico e alinhado. |
+| video-script | Desenvolve roteiros de vídeo persuasivos e estruturados, otimizando cada elemento para engajamento e conversão. |
+| webinar-script | Elabora roteiros de webinar envolventes e persuasivos, do gancho inicial à chamada para ação final. |
+| whatsapp-scripts | Cria e otimiza scripts de WhatsApp persuasivos para vendas diretas, atendimento ao cliente e campanhas de engajamento. |
 
-Cada skill fica em `conteudo-copy/<nome-da-skill>/SKILL.md`.
+---
 
-## Como usar
+## Prompt de Utilização (qualquer LLM)
 
-Instale uma skill copiando a pasta correspondente para o diretório de skills do seu agente (ex.: `~/.hermes/skills/` no Hermes Agent).
+Copie e cole o prompt abaixo na conversa com o seu LLM de preferência (ChatGPT, Claude, Gemini, Llama, entre outros) para carregar a skill desejada:
+
+```text
+Atue como um especialista em [SUBSTITUA PELA SKILL, EX: copywriting para anúncios].
+Utilize as melhores práticas da skill [NOME_DA_SKILL] para produzir o conteúdo solicitado.
+Contexto:
+- Produto / serviço: [descrição do produto ou serviço]
+- Público-alvo: [descrição do público]
+- Plataforma: [onde o conteúdo será publicado]
+- Objetivo: [conversão, engajamento, autoridade, etc.]
+- Tom de voz: [formal, casual, ousado, etc.]
+
+Entregue o conteúdo pronto, com variações quando aplicável, e, ao final, liste de 2 a 3 recomendações para melhorar ainda mais o resultado.
+```
+
+---
+
+## Como Instalar as Skills
+
+### Opção 1 — Instalação no Hermes Agent
+
+As skills vivem no diretório de skills do seu perfil. Para instalar uma ou mais:
+
+```bash
+# 1. Clone o repositório (ou baixe os arquivos)
+git clone https://github.com/wonecosystem/32-skills.git
+
+# 2. Entre na pasta de skills do seu Hermes
+cd ~/.hermes/skills
+
+# 3. Copie a skill desejada (ex.: sales-page-copy)
+cp -r /caminho/para/32-skills/skills/sales-page-copy ~/.hermes/skills/
+
+# 4. Reinicie / inicie uma nova sessão do Hermes para a skill ser carregada
+```
+
+### Opção 2 — Instalação manual (qualquer agente / LLM)
+
+1. Copie a pasta da skill desejada (ex.: `skills/sales-page-copy/`) para o diretório de skills do seu agente.
+2. O arquivo `SKILL.md` dentro da pasta contém as instruções que o agente deve seguir.
+3. Para usar sem instalação, basta colar o **Prompt de Utilização** acima e informar a skill no lugar de `[NOME_DA_SKILL]`.
+
+### Opção 3 — Instalando todas as 32 skills
+
+```bash
+git clone https://github.com/wonecosystem/32-skills.git
+cp -r 32-skills/skills/* ~/.hermes/skills/
+```
+
+> ⚠️ **Dica:** instale apenas as skills que você realmente usa — isso mantém o contexto do agente enxuto e melhora a qualidade das respostas.
+
+---
+
+## Estrutura do Repositório
+
+```
+32-skills/
+├── README.md
+└── skills/
+    ├── ad-copy-variants/SKILL.md
+    ├── bio-writer/SKILL.md
+    ├── blog-seo-writer/SKILL.md
+    ├── ... (demais skills)
+    └── whatsapp-scripts/SKILL.md
+```
+
+Cada skill é uma pasta contendo um arquivo `SKILL.md` com as instruções de atuação, frameworks e exemplos práticos.
