@@ -64,24 +64,21 @@ Entregue o conteúdo pronto, com variações quando aplicável, e, ao final, lis
 
 ## Como Instalar as Skills
 
-### Opção 1 — Instalação no Hermes Agent
+As skills são pastas contendo um arquivo `SKILL.md` com as instruções que o agente de IA deve seguir. A instalação é simples e funciona em qualquer agente que suporte o conceito de skills.
 
-As skills vivem no diretório de skills do seu perfil. Para instalar uma ou mais:
+### Opção 1 — Instalação via repositório (recomendada)
 
 ```bash
 # 1. Clone o repositório (ou baixe os arquivos)
 git clone https://github.com/wonecosystem/32-skills.git
 
-# 2. Entre na pasta de skills do seu Hermes
-cd ~/.hermes/skills
+# 2. Copie a skill desejada (ex.: sales-page-copy) para o diretório de skills do seu agente
+cp -r 32-skills/skills/sales-page-copy /caminho/para/o/diretorio/de/skills/
 
-# 3. Copie a skill desejada (ex.: sales-page-copy)
-cp -r /caminho/para/32-skills/skills/sales-page-copy ~/.hermes/skills/
-
-# 4. Reinicie / inicie uma nova sessão do Hermes para a skill ser carregada
+# 3. Reinicie ou inicie uma nova sessão do seu agente para a skill ser carregada
 ```
 
-### Opção 2 — Instalação manual (qualquer agente / LLM)
+### Opção 2 — Instalação manual
 
 1. Copie a pasta da skill desejada (ex.: `skills/sales-page-copy/`) para o diretório de skills do seu agente.
 2. O arquivo `SKILL.md` dentro da pasta contém as instruções que o agente deve seguir.
@@ -91,7 +88,7 @@ cp -r /caminho/para/32-skills/skills/sales-page-copy ~/.hermes/skills/
 
 ```bash
 git clone https://github.com/wonecosystem/32-skills.git
-cp -r 32-skills/skills/* ~/.hermes/skills/
+cp -r 32-skills/skills/* /caminho/para/o/diretorio/de/skills/
 ```
 
 > ⚠️ **Dica:** instale apenas as skills que você realmente usa — isso mantém o contexto do agente enxuto e melhora a qualidade das respostas.
